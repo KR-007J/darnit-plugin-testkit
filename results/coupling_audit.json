@@ -1,5 +1,5 @@
 {
-  "src_dir": "/home/krish/lfx-prep/darnit/packages/darnit/src/darnit",
+  "src_dir": "packages/darnit/src/darnit",
   "files_scanned": 127,
   "files_with_hits": 21,
   "counts_by_category": {

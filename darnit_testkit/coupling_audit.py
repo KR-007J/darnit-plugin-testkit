@@ -93,7 +93,7 @@ def _classify_line(rel_path: str, line_no: int, line_text: str, doc_lines: set[i
     return "runtime_coupling"
 
 
-def audit_core_coupling(src_dir: Path) -> CouplingReport:
+def audit_core_coupling(src_dir: Path, display_root: str | None = None) -> CouplingReport:
     """Scan a darnit core source tree for Baseline-specific coupling."""
     root = src_dir.resolve()
     files = sorted(
@@ -126,7 +126,7 @@ def audit_core_coupling(src_dir: Path) -> CouplingReport:
             )
 
     return CouplingReport(
-        src_dir=str(root),
+        src_dir=display_root or str(root),
         files_scanned=len(files),
         files_with_hits=len(files_with_hits),
         hits=hits,

@@ -1,6 +1,6 @@
 # Darnit Core Baseline-Coupling Audit
 
-- **Source scanned:** `/home/krish/lfx-prep/darnit/packages/darnit/src/darnit`
+- **Source scanned:** `packages/darnit/src/darnit`
 - **Files scanned:** `127`
 - **Files with Baseline references:** `21`
 - **Runtime coupling hits:** `20` across `6` modules

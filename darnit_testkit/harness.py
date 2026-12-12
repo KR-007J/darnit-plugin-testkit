@@ -98,7 +98,10 @@ def run_plugin_corpus(framework_name: str, corpus_dir: Path) -> PluginCorpusRepo
             expected_map: dict[str, str] = {
                 str(k): str(v).upper() for k, v in labels_data.get("controls", {}).items()
             }
-            with tempfile.TemporaryDirectory(prefix=f"darnit-fixture-{fdir.name}-") as tmp:
+            with tempfile.TemporaryDirectory(
+                prefix=f"darnit-fixture-{fdir.name}-",
+                ignore_cleanup_errors=True,
+            ) as tmp:
                 repo_dir = Path(tmp)
                 _copy_fixture_repo(fdir, repo_dir)
                 results, _summary = run_sieve_audit(

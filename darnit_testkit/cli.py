@@ -21,6 +21,7 @@ def main(argv: list[str] | None = None) -> int:
 
     audit_p = sub.add_parser("audit-coupling", help="Audit Baseline coupling in darnit core")
     audit_p.add_argument("src_dir", type=Path)
+    audit_p.add_argument("--label", default=None, help="Display label for src_dir in reports")
     audit_p.add_argument("--md-out", type=Path, default=None)
     audit_p.add_argument("--json-out", type=Path, default=None)
 
@@ -32,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if args.command == "audit-coupling":
-        report = audit_core_coupling(args.src_dir)
+        report = audit_core_coupling(args.src_dir, display_root=args.label)
         md = render_markdown(report)
         if args.md_out:
             args.md_out.write_text(md, encoding="utf-8")
