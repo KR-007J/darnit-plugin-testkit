@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darnit-plugin-testkit"
+version = "0.1.0"
+description = "Framework-neutral offline corpus verification toolkit and core decoupling audit for Darnit plugins"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+darnit-testkit = "darnit_testkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["darnit_testkit*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

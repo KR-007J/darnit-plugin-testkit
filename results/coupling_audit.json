@@ -1,0 +1,814 @@
+{
+  "src_dir": "/home/krish/lfx-prep/darnit/packages/darnit/src/darnit",
+  "files_scanned": 127,
+  "files_with_hits": 21,
+  "counts_by_category": {
+    "runtime_coupling": 20,
+    "legacy_migration": 11,
+    "doc_or_comment": 54
+  },
+  "modules_by_category": {
+    "runtime_coupling": [
+      "agent/graph.py",
+      "cli.py",
+      "config/framework_schema.py",
+      "config/loader.py",
+      "config/merger.py",
+      "config/schema.py"
+    ],
+    "legacy_migration": [
+      "cli.py",
+      "config/merger.py",
+      "config/operator/migrate.py"
+    ],
+    "doc_or_comment": [
+      "__init__.py",
+      "agent/state.py",
+      "cli.py",
+      "config/context_schema.py",
+      "config/context_storage.py",
+      "config/control_loader.py",
+      "config/discovery.py",
+      "config/framework_schema.py",
+      "config/merger.py",
+      "config/operator/migrate.py",
+      "config/schema.py",
+      "core/audit_cache.py",
+      "core/discovery.py",
+      "core/plugin.py",
+      "core/registry.py",
+      "server/factory.py",
+      "skills/darnit-audit/SKILL.md",
+      "tools/audit.py",
+      "trust/assertions.py"
+    ]
+  },
+  "hits": [
+    {
+      "file": "__init__.py",
+      "line": 9,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "impl = get_implementation(\"openssf-baseline\")"
+    },
+    {
+      "file": "agent/graph.py",
+      "line": 402,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name = framework_name or \"openssf-baseline\""
+    },
+    {
+      "file": "agent/graph.py",
+      "line": 416,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name = framework_name or \"openssf-baseline\""
+    },
+    {
+      "file": "agent/state.py",
+      "line": 43,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework_name: Compliance framework to use (e.g. \"openssf-baseline\")."
+    },
+    {
+      "file": "cli.py",
+      "line": 480,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "# openssf-baseline masked this because its controls use only"
+    },
+    {
+      "file": "cli.py",
+      "line": 709,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework = next(iter(impls)) if len(impls) == 1 else \"openssf-baseline\""
+    },
+    {
+      "file": "cli.py",
+      "line": 732,
+      "category": "legacy_migration",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "if (repo_path / \".baseline.toml\").exists():"
+    },
+    {
+      "file": "cli.py",
+      "line": 733,
+      "category": "legacy_migration",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "lines.extend([\"\", \"This repository has a .baseline.toml, which darnit no longer reads; run `darnit config migrate` to move it.\"])"
+    },
+    {
+      "file": "cli.py",
+      "line": 747,
+      "category": "runtime_coupling",
+      "patterns": [
+        "darnit-baseline"
+      ],
+      "snippet": "logger.info(\"No frameworks found. Install a framework package like darnit-baseline.\")"
+    },
+    {
+      "file": "cli.py",
+      "line": 826,
+      "category": "runtime_coupling",
+      "patterns": [
+        "darnit-baseline"
+      ],
+      "snippet": "logger.warning(\"No skills found in darnit-baseline package. Skipping skill installation.\")"
+    },
+    {
+      "file": "cli.py",
+      "line": 1097,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "\"args\": [\"serve\", \"--framework\", \"openssf-baseline\"],"
+    },
+    {
+      "file": "cli.py",
+      "line": 1102,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "\"args\": [\"--from\", \"darnit-mcp\", \"darnit\", \"serve\", \"--framework\", \"openssf-baseline\"],"
+    },
+    {
+      "file": "cli.py",
+      "line": 1581,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "DEFAULT_FRAMEWORK = \"openssf-baseline\""
+    },
+    {
+      "file": "cli.py",
+      "line": 1775,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "\"\"\"Move .baseline.toml claims to .project/darnit.yaml and print a proposed operator fragment.\"\"\""
+    },
+    {
+      "file": "cli.py",
+      "line": 1814,
+      "category": "legacy_migration",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "\"  4. Re-run the audit, compare results, then delete .baseline.toml.\","
+    },
+    {
+      "file": "cli.py",
+      "line": 1897,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "help=\"Framework to use (default: openssf-baseline if installed, else the only installed framework). Ignored if config file is provided.\","
+    },
+    {
+      "file": "cli.py",
+      "line": 1956,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "help=\"Audit profile name to filter controls (e.g., 'level1_quick' or 'openssf-baseline:level1_quick')\","
+    },
+    {
+      "file": "cli.py",
+      "line": 2010,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "help=\"Filter to a specific implementation (e.g., 'openssf-baseline')\","
+    },
+    {
+      "file": "cli.py",
+      "line": 2059,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "help=\"Framework name to use (e.g., openssf-baseline)\","
+    },
+    {
+      "file": "cli.py",
+      "line": 2100,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "help=\"Framework name (e.g., openssf-baseline).\","
+    },
+    {
+      "file": "cli.py",
+      "line": 2203,
+      "category": "legacy_migration",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "help=\"Move .baseline.toml claims to .project/darnit.yaml and print a proposed operator configuration\","
+    },
+    {
+      "file": "config/context_schema.py",
+      "line": 150,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "Loaded from [context.key] sections in openssf-baseline.toml."
+    },
+    {
+      "file": "config/context_storage.py",
+      "line": 62,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework configuration (e.g., openssf-baseline.toml [context] section)."
+    },
+    {
+      "file": "config/control_loader.py",
+      "line": 11,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "config = load_effective_config_by_name(\"openssf-baseline\", operator=operator)"
+    },
+    {
+      "file": "config/discovery.py",
+      "line": 206,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "Handles both standard CNCF sections and x-openssf-baseline extension."
+    },
+    {
+      "file": "config/framework_schema.py",
+      "line": 3,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "This module defines the schema for framework definition files (e.g., openssf-baseline.toml)"
+    },
+    {
+      "file": "config/framework_schema.py",
+      "line": 13,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name = \"openssf-baseline\""
+    },
+    {
+      "file": "config/framework_schema.py",
+      "line": 109,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "#     - Example: `extends = \"openssf-baseline\"` at framework level"
+    },
+    {
+      "file": "config/framework_schema.py",
+      "line": 1154,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: str  # e.g., \"openssf-baseline\""
+    },
+    {
+      "file": "config/framework_schema.py",
+      "line": 1346,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "This is the root model for framework definition files like openssf-baseline.toml."
+    },
+    {
+      "file": "config/framework_schema.py",
+      "line": 1351,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name = \"openssf-baseline\""
+    },
+    {
+      "file": "config/loader.py",
+      "line": 66,
+      "category": "runtime_coupling",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "schema_key: str  # Key in ProjectConfig (e.g., \"x-openssf-baseline\")"
+    },
+    {
+      "file": "config/loader.py",
+      "line": 76,
+      "category": "runtime_coupling",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "schema_key=\"x-openssf-baseline\","
+    },
+    {
+      "file": "config/merger.py",
+      "line": 7,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "``.baseline.toml`` is not read (framework-design 14.4)."
+    },
+    {
+      "file": "config/merger.py",
+      "line": 14,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "effective = load_effective_config_by_name(\"openssf-baseline\", operator=operator)"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 446,
+      "category": "legacy_migration",
+      "patterns": [
+        "BASELINE_TOML",
+        ".baseline.toml"
+      ],
+      "snippet": "BASELINE_TOML = \".baseline.toml\""
+    },
+    {
+      "file": "config/merger.py",
+      "line": 469,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "\"\"\"The notice for a ``.baseline.toml`` in the audited repository (FR-023)."
+    },
+    {
+      "file": "config/merger.py",
+      "line": 474,
+      "category": "legacy_migration",
+      "patterns": [
+        "BASELINE_TOML"
+      ],
+      "snippet": "if not (Path(repo_path) / BASELINE_TOML).is_file():"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 477,
+      "category": "legacy_migration",
+      "patterns": [
+        "BASELINE_TOML"
+      ],
+      "snippet": "f\"{BASELINE_TOML} is no longer read and was ignored; run `darnit config migrate` to move its \""
+    },
+    {
+      "file": "config/merger.py",
+      "line": 620,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: Framework name (e.g., \"openssf-baseline\")"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 626,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": ">>> path = resolve_framework_path(\"openssf-baseline\")"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 647,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: Framework identifier (e.g., \"openssf-baseline\")"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 656,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": ">>> framework = load_framework_by_name(\"openssf-baseline\")"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 705,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework_name: Framework identifier (e.g., \"openssf-baseline\")"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 732,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "3. Default to \"openssf-baseline\""
+    },
+    {
+      "file": "config/merger.py",
+      "line": 752,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework = load_framework_by_name(\"openssf-baseline\")"
+    },
+    {
+      "file": "config/merger.py",
+      "line": 755,
+      "category": "runtime_coupling",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "\"No framework specified and 'openssf-baseline' not found. \""
+    },
+    {
+      "file": "config/merger.py",
+      "line": 756,
+      "category": "runtime_coupling",
+      "patterns": [
+        "darnit-baseline"
+      ],
+      "snippet": "\"Please install darnit-baseline or specify a framework.\""
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 1,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "\"\"\"Move a repository's .baseline.toml to its new homes (feature 040, US5, FR-022)."
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 20,
+      "category": "legacy_migration",
+      "patterns": [
+        "BASELINE_TOML"
+      ],
+      "snippet": "from darnit.config.merger import BASELINE_TOML"
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 135,
+      "category": "legacy_migration",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "\"# Proposed operator configuration from .baseline.toml. Review it, then add it to\","
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 199,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "\"\"\"Write ``repo``'s .baseline.toml claims to .project/darnit.yaml and propose an operator fragment."
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 202,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "repo: Repository root holding ``.baseline.toml``."
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 207,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "MigrationError: ``.baseline.toml`` is missing or unreadable, or"
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 212,
+      "category": "legacy_migration",
+      "patterns": [
+        "BASELINE_TOML"
+      ],
+      "snippet": "source = repo / BASELINE_TOML"
+    },
+    {
+      "file": "config/operator/migrate.py",
+      "line": 216,
+      "category": "legacy_migration",
+      "patterns": [
+        "BASELINE_TOML"
+      ],
+      "snippet": "raise MigrationError(f\"no {BASELINE_TOML} in {repo}\") from exc"
+    },
+    {
+      "file": "config/schema.py",
+      "line": 4,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": ".project specification with the x-openssf-baseline extension for compliance"
+    },
+    {
+      "file": "config/schema.py",
+      "line": 9,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "- OpenSSF Baseline extension (x-openssf-baseline) for compliance-specific config"
+    },
+    {
+      "file": "config/schema.py",
+      "line": 248,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "# OpenSSF Baseline Extension Models (x-openssf-baseline)"
+    },
+    {
+      "file": "config/schema.py",
+      "line": 390,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "\"\"\"OpenSSF Baseline extension schema (x-openssf-baseline)."
+    },
+    {
+      "file": "config/schema.py",
+      "line": 439,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "x-openssf-baseline:"
+    },
+    {
+      "file": "config/schema.py",
+      "line": 476,
+      "category": "runtime_coupling",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "x_openssf_baseline: BaselineExtension | None = Field(default=None, alias=\"x-openssf-baseline\")"
+    },
+    {
+      "file": "config/schema.py",
+      "line": 502,
+      "category": "doc_or_comment",
+      "patterns": [
+        "x-openssf-baseline"
+      ],
+      "snippet": "2. Extension field (x-openssf-baseline.*)"
+    },
+    {
+      "file": "core/audit_cache.py",
+      "line": 204,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework: Framework name (e.g. ``\"openssf-baseline\"``)."
+    },
+    {
+      "file": "core/discovery.py",
+      "line": 113,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: Implementation name (e.g., 'openssf-baseline')"
+    },
+    {
+      "file": "core/plugin.py",
+      "line": 52,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name = \"openssf-baseline\""
+    },
+    {
+      "file": "core/plugin.py",
+      "line": 63,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "\"\"\"Unique identifier for this implementation (e.g., 'openssf-baseline').\"\"\""
+    },
+    {
+      "file": "core/plugin.py",
+      "line": 92,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "# In openssf-baseline implementation:"
+    },
+    {
+      "file": "core/plugin.py",
+      "line": 94,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "return Path(__file__).parent.parent.parent / \"openssf-baseline.toml\""
+    },
+    {
+      "file": "core/registry.py",
+      "line": 57,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: Framework identifier (e.g., \"openssf-baseline\")"
+    },
+    {
+      "file": "core/registry.py",
+      "line": 63,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": ">>> info = registry.get_framework_info(\"openssf-baseline\")"
+    },
+    {
+      "file": "core/registry.py",
+      "line": 65,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "/path/to/openssf-baseline.toml"
+    },
+    {
+      "file": "core/registry.py",
+      "line": 178,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "openssf-baseline"
+    },
+    {
+      "file": "core/registry.py",
+      "line": 188,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: Framework identifier (e.g., \"openssf-baseline\")"
+    },
+    {
+      "file": "core/registry.py",
+      "line": 200,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "name: Framework identifier (e.g., \"openssf-baseline\")"
+    },
+    {
+      "file": "core/registry.py",
+      "line": 206,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": ">>> path = registry.get_framework_path(\"openssf-baseline\")"
+    },
+    {
+      "file": "server/factory.py",
+      "line": 148,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": ">>> server = create_server(\"openssf-baseline.toml\")"
+    },
+    {
+      "file": "skills/darnit-audit/SKILL.md",
+      "line": 68,
+      "category": "doc_or_comment",
+      "patterns": [
+        "darnit-baseline"
+      ],
+      "snippet": "If no audit tools are available, suggest checking that `darnit serve` is running and that an implementation package is installed (e.g., `pip"
+    },
+    {
+      "file": "tools/audit.py",
+      "line": 60,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "This enables declarative control definitions from openssf-baseline.toml"
+    },
+    {
+      "file": "tools/audit.py",
+      "line": 120,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework_name: Explicit framework name (e.g., \"openssf-baseline\")."
+    },
+    {
+      "file": "tools/audit.py",
+      "line": 376,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "``.baseline.toml`` in the repository was ignored, the errors of a"
+    },
+    {
+      "file": "tools/audit.py",
+      "line": 729,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework_name: Implementation identifier (e.g., \"openssf-baseline\")."
+    },
+    {
+      "file": "tools/audit.py",
+      "line": 844,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework_name: Explicit framework name (e.g., \"openssf-baseline\")."
+    },
+    {
+      "file": "tools/audit.py",
+      "line": 923,
+      "category": "doc_or_comment",
+      "patterns": [
+        "openssf-baseline"
+      ],
+      "snippet": "framework_name: Explicit framework name (e.g., \"openssf-baseline\")."
+    },
+    {
+      "file": "trust/assertions.py",
+      "line": 4,
+      "category": "doc_or_comment",
+      "patterns": [
+        ".baseline.toml"
+      ],
+      "snippet": "(a repository's ``.baseline.toml`` is not read, FR-023). Project data in"
+    }
+  ]
+}
