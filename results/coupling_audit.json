@@ -3,15 +3,14 @@
   "files_scanned": 127,
   "files_with_hits": 21,
   "counts_by_category": {
-    "runtime_coupling": 20,
+    "runtime_coupling": 11,
     "legacy_migration": 11,
-    "doc_or_comment": 54
+    "doc_or_comment": 63
   },
   "modules_by_category": {
     "runtime_coupling": [
       "agent/graph.py",
       "cli.py",
-      "config/framework_schema.py",
       "config/loader.py",
       "config/merger.py",
       "config/schema.py"
@@ -30,6 +29,7 @@
       "config/control_loader.py",
       "config/discovery.py",
       "config/framework_schema.py",
+      "config/loader.py",
       "config/merger.py",
       "config/operator/migrate.py",
       "config/schema.py",
@@ -82,7 +82,7 @@
     },
     {
       "file": "cli.py",
-      "line": 480,
+      "line": 485,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -91,7 +91,7 @@
     },
     {
       "file": "cli.py",
-      "line": 709,
+      "line": 720,
       "category": "runtime_coupling",
       "patterns": [
         "openssf-baseline"
@@ -100,7 +100,7 @@
     },
     {
       "file": "cli.py",
-      "line": 732,
+      "line": 743,
       "category": "legacy_migration",
       "patterns": [
         ".baseline.toml"
@@ -109,7 +109,7 @@
     },
     {
       "file": "cli.py",
-      "line": 733,
+      "line": 744,
       "category": "legacy_migration",
       "patterns": [
         ".baseline.toml"
@@ -118,8 +118,8 @@
     },
     {
       "file": "cli.py",
-      "line": 747,
-      "category": "runtime_coupling",
+      "line": 758,
+      "category": "doc_or_comment",
       "patterns": [
         "darnit-baseline"
       ],
@@ -127,8 +127,8 @@
     },
     {
       "file": "cli.py",
-      "line": 826,
-      "category": "runtime_coupling",
+      "line": 837,
+      "category": "doc_or_comment",
       "patterns": [
         "darnit-baseline"
       ],
@@ -136,7 +136,7 @@
     },
     {
       "file": "cli.py",
-      "line": 1097,
+      "line": 1108,
       "category": "runtime_coupling",
       "patterns": [
         "openssf-baseline"
@@ -145,7 +145,7 @@
     },
     {
       "file": "cli.py",
-      "line": 1102,
+      "line": 1113,
       "category": "runtime_coupling",
       "patterns": [
         "openssf-baseline"
@@ -154,7 +154,7 @@
     },
     {
       "file": "cli.py",
-      "line": 1581,
+      "line": 1607,
       "category": "runtime_coupling",
       "patterns": [
         "openssf-baseline"
@@ -163,7 +163,7 @@
     },
     {
       "file": "cli.py",
-      "line": 1775,
+      "line": 1801,
       "category": "doc_or_comment",
       "patterns": [
         ".baseline.toml"
@@ -172,7 +172,7 @@
     },
     {
       "file": "cli.py",
-      "line": 1814,
+      "line": 1840,
       "category": "legacy_migration",
       "patterns": [
         ".baseline.toml"
@@ -181,8 +181,8 @@
     },
     {
       "file": "cli.py",
-      "line": 1897,
-      "category": "runtime_coupling",
+      "line": 1923,
+      "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
@@ -190,8 +190,8 @@
     },
     {
       "file": "cli.py",
-      "line": 1956,
-      "category": "runtime_coupling",
+      "line": 1982,
+      "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
@@ -199,8 +199,8 @@
     },
     {
       "file": "cli.py",
-      "line": 2010,
-      "category": "runtime_coupling",
+      "line": 2036,
+      "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
@@ -208,8 +208,8 @@
     },
     {
       "file": "cli.py",
-      "line": 2059,
-      "category": "runtime_coupling",
+      "line": 2085,
+      "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
@@ -217,8 +217,8 @@
     },
     {
       "file": "cli.py",
-      "line": 2100,
-      "category": "runtime_coupling",
+      "line": 2126,
+      "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
@@ -226,7 +226,7 @@
     },
     {
       "file": "cli.py",
-      "line": 2203,
+      "line": 2229,
       "category": "legacy_migration",
       "patterns": [
         ".baseline.toml"
@@ -299,7 +299,7 @@
     {
       "file": "config/framework_schema.py",
       "line": 1154,
-      "category": "runtime_coupling",
+      "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
@@ -326,7 +326,7 @@
     {
       "file": "config/loader.py",
       "line": 66,
-      "category": "runtime_coupling",
+      "category": "doc_or_comment",
       "patterns": [
         "x-openssf-baseline"
       ],
@@ -361,7 +361,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 446,
+      "line": 448,
       "category": "legacy_migration",
       "patterns": [
         "BASELINE_TOML",
@@ -371,7 +371,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 469,
+      "line": 471,
       "category": "doc_or_comment",
       "patterns": [
         ".baseline.toml"
@@ -380,7 +380,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 474,
+      "line": 476,
       "category": "legacy_migration",
       "patterns": [
         "BASELINE_TOML"
@@ -389,7 +389,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 477,
+      "line": 479,
       "category": "legacy_migration",
       "patterns": [
         "BASELINE_TOML"
@@ -398,7 +398,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 620,
+      "line": 622,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -407,7 +407,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 626,
+      "line": 628,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -416,7 +416,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 647,
+      "line": 649,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -425,7 +425,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 656,
+      "line": 658,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -434,7 +434,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 705,
+      "line": 707,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -443,7 +443,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 732,
+      "line": 734,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -452,7 +452,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 752,
+      "line": 754,
       "category": "runtime_coupling",
       "patterns": [
         "openssf-baseline"
@@ -461,7 +461,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 755,
+      "line": 757,
       "category": "runtime_coupling",
       "patterns": [
         "openssf-baseline"
@@ -470,7 +470,7 @@
     },
     {
       "file": "config/merger.py",
-      "line": 756,
+      "line": 758,
       "category": "runtime_coupling",
       "patterns": [
         "darnit-baseline"
@@ -614,7 +614,7 @@
     },
     {
       "file": "core/audit_cache.py",
-      "line": 204,
+      "line": 205,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -623,7 +623,7 @@
     },
     {
       "file": "core/discovery.py",
-      "line": 113,
+      "line": 121,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
@@ -659,12 +659,12 @@
     },
     {
       "file": "core/plugin.py",
-      "line": 94,
+      "line": 95,
       "category": "doc_or_comment",
       "patterns": [
         "openssf-baseline"
       ],
-      "snippet": "return Path(__file__).parent.parent.parent / \"openssf-baseline.toml\""
+      "snippet": "return Path(str(files(__package__) / \"openssf-baseline.toml\"))"
     },
     {
       "file": "core/registry.py",

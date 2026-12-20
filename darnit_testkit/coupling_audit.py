@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import ast
+import io
 import re
+import tokenize
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -84,10 +86,37 @@ def _docstring_lines(source: str) -> set[int]:
     return lines
 
 
+def _code_only_line(line_text: str) -> str:
+    """Return the portion of a Python line outside trailing # comments."""
+    try:
+        tokens = list(tokenize.generate_tokens(io.StringIO(line_text).readline))
+    except tokenize.TokenError:
+        return line_text
+    comment_cols = [tok.start[1] for tok in tokens if tok.type == tokenize.COMMENT]
+    if not comment_cols:
+        return line_text
+    return line_text[: comment_cols[0]]
+
+
+def _is_non_logic_message_line(code_text: str) -> bool:
+    """True for CLI help/logger/error example strings that don't route control flow."""
+    stripped = code_text.lstrip()
+    return stripped.startswith(("help=", "logger."))
+
+
 def _classify_line(rel_path: str, line_no: int, line_text: str, doc_lines: set[int]) -> str:
     stripped = line_text.lstrip()
     if rel_path.endswith(".md") or line_no in doc_lines or stripped.startswith("#"):
         return "doc_or_comment"
+    if rel_path.endswith(".py"):
+        code_only = _code_only_line(line_text)
+        if not _PATTERN_RE.search(code_only):
+            return "doc_or_comment"
+        if ".baseline.toml" in code_only or "BASELINE_TOML" in code_only or "migrate" in rel_path:
+            return "legacy_migration"
+        if _is_non_logic_message_line(code_only):
+            return "doc_or_comment"
+        return "runtime_coupling"
     if ".baseline.toml" in line_text or "BASELINE_TOML" in line_text or "migrate" in rel_path:
         return "legacy_migration"
     return "runtime_coupling"
@@ -156,9 +185,7 @@ def render_markdown(report: CouplingReport) -> str:
         if hit.category != "runtime_coupling":
             continue
         snippet = hit.snippet.replace("|", "\\|").replace("`", "'")
-        lines.append(
-            f"| `{hit.file}` | {hit.line} | `{', '.join(hit.patterns)}` | `{snippet}` |"
-        )
+        lines.append(f"| `{hit.file}` | {hit.line} | `{', '.join(hit.patterns)}` | `{snippet}` |")
     lines.extend(["", "## Legacy `.baseline.toml` Migration Modules", ""])
     for mod in mods["legacy_migration"]:
         lines.append(f"- `{mod}`")
